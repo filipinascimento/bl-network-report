@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/brainlife/abcd-spec"><img src="https://img.shields.io/badge/ABCD_Spec-v1.1-green.svg" alt="ABCD Spec v1.1"></a>
-  <a href="https://doi.org/10.25663/brainlife.app.435"><img src="https://img.shields.io/badge/Brainlife-brainlife.app.435-blue.svg" alt="Run on brainlife.io"></a>
+  <a href="https://brainlife.io/app/6b0cea503f1eed74866a925c"><img src="https://img.shields.io/badge/Brainlife-0.2.1-blue.svg" alt="Run version 0.2.1 on brainlife.io"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-see_LICENSE-lightgrey.svg" alt="License"></a>
 </p>
 
@@ -24,7 +24,7 @@ Loads the first network of a JSON Graph Format file with igraph (by default keep
 | **Outputs** | `report/html` |
 | **Container** | `filsilva/cxnetwork:0.2.0` |
 | **Resources** | 1 CPUs |
-| **Run it** | [doi.org/10.25663/brainlife.app.435](https://doi.org/10.25663/brainlife.app.435) |
+| **Run it** | [Brainlife 0.2.1](https://brainlife.io/app/6b0cea503f1eed74866a925c) |
 
 #### Inputs
 
@@ -45,7 +45,7 @@ Loads the first network of a JSON Graph Format file with igraph (by default keep
 
 ### On brainlife.io
 
-Open the App at [doi.org/10.25663/brainlife.app.435](https://doi.org/10.25663/brainlife.app.435), choose a `generic/network` from your project, optionally add a second network with null-model realizations, and press **Execute**. The results are saved to your project as `report/html`.
+Open the App at [Brainlife 0.2.1](https://brainlife.io/app/6b0cea503f1eed74866a925c), choose a `generic/network` from your project, optionally add a second network with null-model realizations, and press **Execute**. The results are saved to your project as `report/html`.
 
 ### Locally
 
@@ -72,7 +72,7 @@ To add a null-model comparison, set `"nullmodels"` to the path of a separate JGF
 
 If you use this App, please cite it, the software it builds on and brainlife.io:
 
-- Network Report. brainlife.io App. [doi:10.25663/brainlife.app.435](https://doi.org/10.25663/brainlife.app.435)
+- Network Report. Original brainlife.io app. [doi:10.25663/brainlife.app.435](https://doi.org/10.25663/brainlife.app.435)
 - Bassett D. S., Sporns O. Network neuroscience. Nature Neuroscience 20(3):353 (2017). [doi:10.1038/nn.4502](https://doi.org/10.1038/nn.4502)
 - Costa L. da F., Rodrigues F. A., Travieso G., Villas Boas P. R. Characterization of complex networks: A survey of measurements. Advances in Physics 56(1):167-242 (2007).
 - Costa, L. da F., Francisco A. Rodrigues, Gonzalo Travieso, and Paulino Ribeiro Villas Boas. "Characterization of complex networks: A survey of measurements." Advances in physics 56, no. 1 (2007): 167-242.[https://doi.org/10.1080/00018730601170527](https://doi.org/10.1080/00018730601170527)
