@@ -117,7 +117,7 @@ with open(configFilename, "r") as fd:
 networks = jgf.igraph.load(config["network"], compressed=True)
 
 
-nullNetworks = None
+nullNetworks = []
 if("nullmodels" in config and config["nullmodels"]):
 	nullNetworks = jgf.igraph.load(config["nullmodels"], compressed=True)
 
